@@ -1,0 +1,91 @@
+{
+  "period": "September 2026",
+  "period_date": "2026-09-01",
+  "published": "12th November 2026",
+  "source_file": "rtt_trust_2026-09.xls",
+  "coverage": "NHS acute trusts in England; excludes independent sector providers",
+  "checks": {
+    "waiting": {
+      "rows": 3432,
+      "trusts": 143,
+      "null_band_values": 0,
+      "band_sum_matches_nhs_total": 3432,
+      "pct_within_18_matches_nhs": 2443,
+      "pct_within_18_compared": 2443,
+      "median_compared": 2345,
+      "median_max_abs_diff_weeks": 0.0,
+      "median_suppressed_by_nhs": 1087,
+      "smallest_total_with_nhs_median": 20,
+      "total_row_equals_sum_of_specialties": 143,
+      "unmapped_regions": 0
+    },
+    "admitted": {
+      "rows": 3432,
+      "trusts": 143,
+      "null_band_values": 0,
+      "band_sum_matches_nhs_total": 3432,
+      "pct_within_18_matches_nhs": 2025,
+      "pct_within_18_compared": 2025,
+      "median_compared": 1570,
+      "median_max_abs_diff_weeks": 0.0,
+      "median_suppressed_by_nhs": 1862,
+      "smallest_total_with_nhs_median": 20,
+      "total_row_equals_sum_of_specialties": 143,
+      "unmapped_regions": 0
+    },
+    "non_admitted": {
+      "rows": 3432,
+      "trusts": 143,
+      "null_band_values": 0,
+      "band_sum_matches_nhs_total": 3432,
+      "pct_within_18_matches_nhs": 2395,
+      "pct_within_18_compared": 2395,
+      "median_compared": 2231,
+      "median_max_abs_diff_weeks": 0.0,
+      "median_suppressed_by_nhs": 1201,
+      "smallest_total_with_nhs_median": 20,
+      "total_row_equals_sum_of_specialties": 143,
+      "unmapped_regions": 0
+    },
+    "new_periods": {
+      "trusts": 143,
+      "independent_providers": 383,
+      "trusts_matching_waiting_file": 143,
+      "total_row_equals_sum_of_specialties": 143,
+      "trust_plus_independent_referrals": 1896640,
+      "timeseries_reported_referrals_same_month": 1896640
+    },
+    "timeseries": {
+      "months": 230,
+      "first_month": "2007-08-01",
+      "last_month": "2026-09-01",
+      "series_breaks": [
+        "2024-02-01"
+      ],
+      "missing_months": 0
+    }
+  },
+  "england": {
+    "period": "September 2026",
+    "patients_waiting": 6571331,
+    "within_18_weeks": 4273195,
+    "pct_within_18_weeks": 0.65028,
+    "over_52_weeks": 105869,
+    "over_65_weeks": 11412,
+    "over_78_weeks": 1552,
+    "over_104_weeks": 153,
+    "median_weeks": 12.48,
+    "p92_weeks": 38.1,
+    "trusts": 143,
+    "trusts_meeting_standard": 10,
+    "ranked_trusts": 134,
+    "ranked_trusts_meeting_standard": 4,
+    "new_referrals": 1715161,
+    "treated": 1449327,
+    "national_month": "2026-09-01",
+    "national_patients_waiting": 7375866,
+    "national_pct_within_18_weeks": 0.65848,
+    "national_over_52_weeks": 116353,
+    "national_median_weeks": 12.18
+  }
+}
